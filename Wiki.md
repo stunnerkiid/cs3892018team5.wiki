@@ -23,7 +23,7 @@ The purpose of our project is to generate a daily Chinese fortune and a backstor
 # Process description
 # Communications
 
-![](https://www.google.com/search?q=slack&safe=off&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiLz4u-5cTZAhWwq1kKHdVfBRYQ_AUICygC#imgrc=Vto5ILPZgqRfhM:)
+![](https://itunes.apple.com/us/app/slack/id618783545?mt=8)
 
 
 
