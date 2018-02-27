@@ -22,8 +22,10 @@ The purpose of our project is to generate a daily Chinese fortune and a backstor
 # Sprint 3
 # Process description
 # Communications
+Slack
+# Tools
+Android Studio
 
-![](https://itunes.apple.com/us/app/slack/id618783545?mt=8)
 
 
 
